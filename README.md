@@ -4,7 +4,9 @@ An autonomous indoor robot designed to guide visually impaired users between roo
 
 ## Demo
 
-> Add a photo or short video of C.L.E.A.R. in action here
+[Watch C.L.E.A.R. in action on YouTube](https://youtu.be/dp0__scX9JY)
+
+
 
 ## Overview
 
